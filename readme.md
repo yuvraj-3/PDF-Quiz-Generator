@@ -52,4 +52,4 @@ PDF_QUIZ_GENERATOR/
 
 ## Author
 
-**Yuvraj Kumar **
+**Yuvraj Kumar**
